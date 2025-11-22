@@ -9,7 +9,7 @@ ctk.set_appearance_mode("dark")  # Dark giống macOS
 ctk.set_default_color_theme("blue")
 
 # ================== Quản lý dữ liệu ==================
-DATA_FILE = "students copy.csv" 
+DATA_FILE = "students.csv" 
 
 def load_data():
     data = []
